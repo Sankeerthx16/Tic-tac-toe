@@ -1,0 +1,80 @@
+h1{
+    font-size: 3em;
+    text-align: center;
+}
+#mes{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    font-size: 2rem;
+    margin-top: 20px;
+}
+.top{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    font-size: 2rem;
+}
+#newgame{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 40px;
+    font-size: 2rem;
+    margin-top: 20px;
+    background-color: rgb(64, 201, 222);
+    border-radius: 10px;
+    
+}
+body{
+    background-color: aquamarine;
+}
+.box{
+   display: flex;
+    flex-wrap: wrap;   /* Allows items to move to the next line */
+    width: 340px;      /* 3 boxes × 80px + gaps */
+    gap: 5px;
+}
+.total{
+margin-top: 20px;
+display: flex;
+text-align: center;
+justify-content: center;
+
+}
+.but{
+    height:100px;
+    width: 100px;
+    background-color: burlywood;
+    border: 2px solid black;
+    border-radius: 30px;
+    color: black;
+    text-decoration: solid rgb(4, 0, 0) 2px;
+    font-size: 3rem;
+    text-decoration: red;
+}
+.r{
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  
+}
+#reset{
+    height: 50px;
+    width: 100px;
+    background-color: rgb(64, 201, 222);
+    border: 2px solid rgb(14, 15, 11);
+    border-radius: 10px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+   padding-top: 10px;
+   font-size: 1rem;
+   font-weight: bold;
+
+}
+
